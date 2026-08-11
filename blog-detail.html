@@ -251,52 +251,30 @@
 
 
   <!-- ==========================================================================
-       SECTION 3: ARTICLE HEADER & BREADCRUMB
+       PAGE HEADER BANNER (HIGH-TECH PARALLAX BANNER)
        ========================================================================== -->
-  <section class="bg-slate-950 text-white pt-24 sm:pt-32 pb-14 sm:pb-16 relative overflow-hidden border-b border-slate-800">
-    <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-blue-900/30 via-slate-950 to-slate-950 pointer-events-none"></div>
+  <section
+    class="relative py-16 sm:py-24 flex items-center justify-center bg-slate-950 text-white overflow-hidden min-h-[280px]">
+    <div class="absolute inset-0 z-0 overflow-hidden">
+      <img id="parallax-header-img" src="assets/images/page-header-bg.png" alt="DNS Lasers Header Background"
+        class="w-full h-full object-cover object-center opacity-70 scale-110 will-change-transform transition-transform duration-100 ease-out" />
+      <div class="absolute inset-0 bg-gradient-to-b from-slate-950/70 via-slate-950/45 to-slate-950/85"></div>
+      <div class="absolute inset-0 bg-gradient-to-r from-slate-950/75 via-transparent to-slate-950/75"></div>
+    </div>
 
-    <div class="container-custom relative z-10 px-4 max-w-4xl mx-auto space-y-6">
-      <!-- Breadcrumb -->
-      <nav class="flex items-center gap-2 text-xs font-semibold text-slate-400">
-        <a href="index.html" class="hover:text-white transition-colors">Home</a>
-        <span>/</span>
-        <a href="blog.html" class="hover:text-white transition-colors">Blog</a>
-        <span>/</span>
-        <span class="text-blue-400 font-bold">Fiber Laser vs CO2</span>
-      </nav>
-
-      <!-- Category & Meta Tags -->
-      <div class="flex flex-wrap items-center gap-3 text-xs text-slate-400">
-        <span class="px-3.5 py-1 rounded-full bg-blue-600/20 text-blue-400 font-mono font-extrabold border border-blue-500/30">
-          Sheet Metal Cutting
-        </span>
-        <span>•</span>
-        <span class="flex items-center gap-1"><i data-lucide="calendar" class="w-3.5 h-3.5 text-blue-400"></i> August 2026</span>
-        <span>•</span>
-        <span class="flex items-center gap-1"><i data-lucide="clock" class="w-3.5 h-3.5 text-blue-400"></i> 8 Min Read</span>
-        <span>•</span>
-        <span class="flex items-center gap-1 text-emerald-400 font-bold"><i data-lucide="shield-check" class="w-3.5 h-3.5"></i> Peer Reviewed</span>
-      </div>
-
-      <h1 class="text-2xl sm:text-4xl lg:text-5xl font-black text-white tracking-tight leading-tight">
-        Fiber Laser vs CO2 Laser: The Ultimate 2026 Comparison for Sheet Metal Fabricators
+    <div class="container-custom relative z-10 text-center space-y-3 px-4">
+      <h1 class="text-2xl sm:text-4xl lg:text-5xl font-black text-white tracking-tight drop-shadow-lg max-w-4xl mx-auto leading-tight">
+        Fiber Laser vs CO2 Laser Comparison
       </h1>
 
-      <p class="text-slate-300 text-sm sm:text-base lg:text-lg leading-relaxed">
-        Why global sheet metal processing has overwhelmingly shifted towards Solid-State Fiber Lasers. An unbiased technical analysis of electrical efficiency, cutting speeds, consumable costs, and ROI.
-      </p>
-
-      <!-- Author Bar -->
-      <div class="flex items-center gap-3.5 pt-2 border-t border-slate-800">
-        <div class="w-11 h-11 rounded-full bg-blue-600 flex items-center justify-center text-white font-black text-sm shadow-md">
-          DNS
-        </div>
-        <div>
-          <div class="text-sm font-extrabold text-white">DNS Lasers Application Engineering Group</div>
-          <div class="text-xs text-slate-400">Vishwak Technologies Pvt. Ltd. • Gandhinagar, Gujarat</div>
-        </div>
-      </div>
+      <nav aria-label="Breadcrumb"
+        class="flex items-center justify-center gap-2 text-sm sm:text-base font-medium text-slate-300">
+        <a href="index.html" class="hover:text-blue-400 transition-colors">Home</a>
+        <span class="text-blue-400 font-bold">&rarr;</span>
+        <a href="blog.html" class="hover:text-blue-400 transition-colors">Blog</a>
+        <span class="text-blue-400 font-bold">&rarr;</span>
+        <span class="text-white font-bold">Fiber Laser vs CO2</span>
+      </nav>
     </div>
   </section>
 
@@ -310,6 +288,40 @@
 
         <!-- ARTICLE BODY (LEFT 8 COLS) -->
         <main class="lg:col-span-8 space-y-8 text-slate-800 text-sm sm:text-base leading-relaxed">
+
+          <!-- Article Header Meta & Title -->
+          <div class="space-y-4 border-b border-slate-200 pb-6">
+            <div class="flex flex-wrap items-center gap-3 text-xs text-slate-500 font-bold">
+              <span class="px-3 py-1 rounded-full bg-blue-50 text-blue-600 font-mono font-extrabold border border-blue-200">
+                Sheet Metal Cutting
+              </span>
+              <span>•</span>
+              <span class="flex items-center gap-1"><i data-lucide="calendar" class="w-3.5 h-3.5 text-blue-600"></i> August 2026</span>
+              <span>•</span>
+              <span class="flex items-center gap-1"><i data-lucide="clock" class="w-3.5 h-3.5 text-blue-600"></i> 8 Min Read</span>
+              <span>•</span>
+              <span class="flex items-center gap-1 text-emerald-600 font-bold"><i data-lucide="shield-check" class="w-3.5 h-3.5"></i> Verified Guide</span>
+            </div>
+
+            <h1 class="text-2xl sm:text-3xl lg:text-4xl font-black text-slate-900 tracking-tight leading-tight">
+              Fiber Laser vs CO2 Laser: The Ultimate 2026 Comparison for Sheet Metal Fabricators
+            </h1>
+
+            <p class="text-slate-600 text-sm sm:text-base leading-relaxed">
+              Why global sheet metal processing has overwhelmingly shifted towards Solid-State Fiber Lasers. An unbiased technical analysis of electrical efficiency, cutting speeds, consumable costs, and ROI.
+            </p>
+
+            <!-- Author Card -->
+            <div class="flex items-center gap-3.5 pt-3">
+              <div class="w-10 h-10 rounded-full bg-blue-600 flex items-center justify-center text-white font-black text-xs shadow-sm">
+                DNS
+              </div>
+              <div>
+                <div class="text-xs sm:text-sm font-extrabold text-slate-900">DNS Lasers Application Engineering Group</div>
+                <div class="text-[11px] text-slate-500">Vishwak Technologies Pvt. Ltd. • Gandhinagar, Gujarat</div>
+              </div>
+            </div>
+          </div>
 
           <!-- Featured Image -->
           <div class="rounded-3xl overflow-hidden shadow-xl border border-slate-200 bg-slate-900">
