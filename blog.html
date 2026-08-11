@@ -66,18 +66,18 @@
           class="brand-logo-img h-10 xs:h-12 sm:h-16 w-auto object-contain transition-all duration-300" />
       </a>
 
-      <!-- Navigation Links -->
-      <nav class="hidden lg:flex items-center gap-6 sm:gap-8 text-sm font-bold text-slate-900">
+      <!-- Streamlined Navigation Links (Desktop) -->
+      <nav class="hidden lg:flex items-center gap-6 sm:gap-10 text-sm font-bold text-slate-900">
         <a href="index.html" class="hover:text-blue-600 transition-colors py-2">Home</a>
 
-        <!-- Products Dropdown -->
+        <!-- Products Multi-level Flyout Dropdown -->
         <div class="relative group" id="mega-menu-trigger">
           <a href="product.html" class="hover:text-blue-600 transition-colors py-2 flex items-center gap-1.5 font-bold cursor-pointer">
             <span>Products</span>
             <i data-lucide="chevron-down" class="w-4 h-4 text-slate-500 group-hover:text-blue-600 group-hover:rotate-180 transition-transform duration-300"></i>
           </a>
 
-          <!-- Level 1 Main Dropdown Panel -->
+          <!-- Level 1 Main Dropdown Panel (Offset to left so right flyout fits cleanly) -->
           <div id="mega-menu"
             class="absolute top-full -left-24 sm:-left-32 w-72 xs:w-80 bg-white border border-slate-200/90 rounded-2xl p-2 shadow-2xl shadow-slate-900/10 opacity-0 pointer-events-none group-hover:opacity-100 group-hover:pointer-events-auto transition-all duration-200 translate-y-1 group-hover:translate-y-0 z-50 space-y-1 font-bold text-xs sm:text-sm text-slate-800">
             
@@ -89,7 +89,7 @@
                 <i data-lucide="chevron-right" class="w-4 h-4 text-slate-400 group-hover/sub:text-blue-600 group-hover/sub:translate-x-0.5 transition-all"></i>
               </a>
 
-              <!-- Level 2 Flyout Submenu -->
+              <!-- Level 2 Flyout Submenu (Flies out to the RIGHT) -->
               <div
                 class="absolute top-0 left-[calc(100%+6px)] w-72 xs:w-80 bg-white border border-slate-200/90 rounded-2xl p-2 shadow-2xl shadow-slate-900/10 opacity-0 pointer-events-none group-hover/sub:opacity-100 group-hover/sub:pointer-events-auto transition-all duration-200 translate-x-1 group-hover/sub:translate-x-0 z-50 space-y-1">
                 <a href="product-detail.html" class="block px-4 py-3 rounded-xl bg-blue-50 text-blue-600 font-bold transition-colors">
@@ -109,6 +109,7 @@
                 <i data-lucide="chevron-right" class="w-4 h-4 text-slate-400 group-hover/sub:text-blue-600 group-hover/sub:translate-x-0.5 transition-all"></i>
               </a>
 
+              <!-- Level 2 Flyout Submenu (Flies out to the RIGHT) -->
               <div
                 class="absolute top-0 left-[calc(100%+6px)] w-72 xs:w-80 bg-white border border-slate-200/90 rounded-2xl p-2 shadow-2xl shadow-slate-900/10 opacity-0 pointer-events-none group-hover/sub:opacity-100 group-hover/sub:pointer-events-auto transition-all duration-200 translate-x-1 group-hover/sub:translate-x-0 z-50 space-y-1">
                 <a href="product.html#categories" class="block px-4 py-3 rounded-xl hover:bg-blue-50/80 hover:text-blue-600 transition-colors">
@@ -120,6 +121,7 @@
               </div>
             </div>
 
+            <!-- Item 3: Large Format CNC Fiber Laser Machine (Direct Link) -->
             <div>
               <a href="product.html#categories"
                 class="block px-4 py-3 rounded-xl hover:bg-blue-50/80 hover:text-blue-600 transition-colors">
@@ -127,6 +129,7 @@
               </a>
             </div>
 
+            <!-- Item 4: Tube Laser Cutting Machine (Direct Link) -->
             <div>
               <a href="product.html#categories"
                 class="block px-4 py-3 rounded-xl hover:bg-blue-50/80 hover:text-blue-600 transition-colors">
@@ -138,7 +141,7 @@
         </div>
 
         <a href="about.html" class="hover:text-blue-600 transition-colors py-2">About Us</a>
-        <a href="blog.html" class="text-blue-600 font-extrabold py-2 border-b-2 border-blue-600">Blog</a>
+        <a href="blog.html" class="text-blue-600 font-extrabold transition-colors py-2 border-b-2 border-blue-600">Blog</a>
         <a href="contact.html" class="hover:text-blue-600 transition-colors py-2">Contact Us</a>
       </nav>
 
@@ -159,7 +162,9 @@
     </div>
   </header>
 
-  <!-- Mobile Drawer Navigation -->
+  <!-- ==========================================================================
+       MOBILE MENU DRAWER
+       ========================================================================== -->
   <div id="mobile-menu-drawer"
     class="fixed inset-y-0 right-0 w-full sm:w-80 bg-white shadow-2xl z-[100] transform translate-x-full transition-transform duration-300 flex flex-col justify-between p-6 overflow-y-auto">
     <div class="space-y-6">
@@ -239,7 +244,7 @@
     </div>
 
     <div class="space-y-3 pt-6 border-t border-slate-100">
-      <button class="open-quote-modal btn-primary w-full flex items-center justify-center gap-2">
+      <button class="open-quote-modal btn-primary w-full">
         <span>Request Instant Quote</span>
         <i data-lucide="arrow-right" class="w-4 h-4"></i>
       </button>
