@@ -15,6 +15,9 @@
     href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&family=Inter:wght@400;500;600;700;800;900&family=Red+Hat+Display:wght@400;500;600;700;800;900&display=swap"
     rel="stylesheet">
 
+  <!-- Swiper.js CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
   <!-- AOS (Animate On Scroll) Library CSS -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" />
 
@@ -463,21 +466,40 @@
           <!-- Social Share & Tags -->
           <div class="pt-6 border-t border-slate-200 flex flex-wrap items-center justify-between gap-4">
             <div class="flex items-center gap-2 text-xs font-bold text-slate-600">
-              <span>Tags:</span>
+              <span class="text-slate-400 font-medium">Tags:</span>
               <span class="px-2.5 py-1 bg-slate-100 rounded-lg text-slate-700">#FiberLaser</span>
               <span class="px-2.5 py-1 bg-slate-100 rounded-lg text-slate-700">#SheetMetal</span>
               <span class="px-2.5 py-1 bg-slate-100 rounded-lg text-slate-700">#IndustrialAutomation</span>
             </div>
 
-            <div class="flex items-center gap-2 text-xs font-bold text-slate-600">
-              <span>Share Article:</span>
-              <a href="https://www.linkedin.com/sharing/share-offsite/?url=https://dnslasers.com/blog-detail.html" target="_blank"
-                class="w-8 h-8 rounded-lg bg-blue-600 text-white flex items-center justify-center hover:bg-blue-700 transition-colors">
-                <i data-lucide="linkedin" class="w-4 h-4"></i>
+            <div class="flex items-center gap-2.5 text-xs font-bold text-slate-700">
+              <span class="text-slate-400 font-medium">Share Article:</span>
+
+              <!-- LinkedIn -->
+              <a href="https://www.linkedin.com/sharing/share-offsite/?url=https://dnslasers.com/blog-detail.html" target="_blank" rel="noopener noreferrer"
+                title="Share on LinkedIn"
+                class="w-9 h-9 rounded-xl bg-[#0A66C2] hover:bg-[#084e96] text-white flex items-center justify-center transition-all shadow-sm hover:scale-105 cursor-pointer">
+                <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
+                  <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+                </svg>
               </a>
-              <a href="https://api.whatsapp.com/send?text=Check%20out%20this%20Fiber%20Laser%20Guide:%20https://dnslasers.com/blog-detail.html" target="_blank"
-                class="w-8 h-8 rounded-lg bg-emerald-600 text-white flex items-center justify-center hover:bg-emerald-700 transition-colors">
-                <i data-lucide="message-circle" class="w-4 h-4"></i>
+
+              <!-- WhatsApp -->
+              <a href="https://api.whatsapp.com/send?text=Check%20out%20this%20Fiber%20Laser%20Guide:%20https://dnslasers.com/blog-detail.html" target="_blank" rel="noopener noreferrer"
+                title="Share on WhatsApp"
+                class="w-9 h-9 rounded-xl bg-[#25D366] hover:bg-[#1ebd59] text-white flex items-center justify-center transition-all shadow-sm hover:scale-105 cursor-pointer">
+                <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
+                  <path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0 0 12.04 2m.01 1.67c2.2 0 4.26.86 5.82 2.42a8.225 8.225 0 0 1 2.41 5.83c0 4.54-3.7 8.24-8.24 8.24-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.196 8.196 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24m4.52 11.66c-.25-.13-1.47-.72-1.7-.81-.23-.08-.39-.13-.56.13-.17.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.13-1.06-.39-2.03-1.25-.75-.67-1.26-1.5-1.41-1.75-.15-.25-.02-.39.11-.51.11-.11.25-.29.37-.44.13-.14.17-.25.25-.42.08-.17.04-.31-.02-.44-.06-.13-.56-1.35-.77-1.85-.2-.49-.41-.42-.56-.43h-.48c-.17 0-.44.06-.67.31-.23.25-.88.86-.88 2.1 0 1.24.9 2.44 1.03 2.61.13.17 1.77 2.7 4.29 3.79.6.26 1.07.41 1.44.53.6.19 1.15.16 1.58.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.15-1.18-.06-.11-.23-.17-.48-.3z"/>
+                </svg>
+              </a>
+
+              <!-- X / Twitter -->
+              <a href="https://twitter.com/intent/tweet?url=https://dnslasers.com/blog-detail.html&text=Fiber%20Laser%20vs%20CO2%20Laser%20Guide" target="_blank" rel="noopener noreferrer"
+                title="Share on X"
+                class="w-9 h-9 rounded-xl bg-slate-900 hover:bg-black text-white flex items-center justify-center transition-all shadow-sm hover:scale-105 cursor-pointer">
+                <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24">
+                  <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+                </svg>
               </a>
             </div>
           </div>
@@ -560,62 +582,229 @@
 
 
   <!-- ==========================================================================
-       SECTION 5: RELATED ARTICLES
+       SECTION 5: MORE ARTICLES FROM KNOWLEDGE HUB (SWIPER CAROUSEL SLIDER)
        ========================================================================== -->
-  <section class="py-12 sm:py-16 bg-slate-100 border-t border-slate-200">
-    <div class="container-custom px-4 space-y-8">
-      <div class="flex items-center justify-between">
+  <section class="section-padding bg-slate-50 border-t border-slate-200 overflow-hidden">
+    <div class="container-custom px-4 space-y-10">
+
+      <!-- Section Header -->
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
         <div>
-          <h2 class="text-xl sm:text-2xl font-black text-slate-900">More Articles from Knowledge Hub</h2>
-          <p class="text-xs sm:text-sm text-slate-500">Continue exploring high-precision laser cutting insights.</p>
+          <h2 class="section-title">Related Articles</h2>
+          <p class="section-subtitle">
+            Continue exploring high-precision laser cutting insights and engineering best practices.
+          </p>
         </div>
-        <a href="blog.html" class="text-xs sm:text-sm font-extrabold text-blue-600 hover:underline flex items-center gap-1">
-          View All <i data-lucide="arrow-right" class="w-4 h-4"></i>
+
+        <a href="blog.html"
+          class="inline-flex items-center gap-1.5 text-xs sm:text-sm font-extrabold text-blue-600 hover:text-blue-700 transition-colors shrink-0">
+          <span>View All Articles</span>
+          <i data-lucide="arrow-right" class="w-4 h-4"></i>
         </a>
       </div>
 
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+      <!-- Blogs Swiper Carousel Slider -->
+      <div data-aos="fade-up" data-aos-delay="100"
+        class="swiper swiper-blogs relative w-full min-w-0 max-w-full overflow-hidden">
+        <div class="swiper-wrapper">
 
-        <div class="bg-white rounded-2xl p-5 border border-slate-200/90 shadow-sm space-y-3 flex flex-col justify-between">
-          <div class="space-y-2">
-            <span class="text-[11px] font-mono font-bold text-blue-600 uppercase">Machine Selection</span>
-            <h3 class="font-extrabold text-sm text-slate-900 hover:text-blue-600 transition-colors">
-              <a href="blog-detail.html">How to Choose the Right Fiber Laser Power for Your Workshop</a>
-            </h3>
-            <p class="text-xs text-slate-600 line-clamp-2">Speed and thickness benchmarks for 1kW up to 30kW laser sources.</p>
+          <!-- SLIDE 1 -->
+          <div class="swiper-slide">
+            <article class="card-custom card-hover overflow-hidden group flex flex-col h-full p-0">
+              <div class="h-52 bg-slate-900 relative overflow-hidden shrink-0">
+                <img src="assets/images/laser-cutting-machine-for-steel.jpg" alt="High Power Fiber Laser"
+                  class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 brightness-95" />
+                <div
+                  class="absolute top-3.5 left-3.5 px-3 py-1 rounded-full bg-slate-950/80 backdrop-blur-md border border-white/20 text-white text-[10px] font-mono uppercase font-bold tracking-wider">
+                  FIBER LASER TECH
+                </div>
+              </div>
+              <div class="p-6 space-y-3 flex-1 flex flex-col justify-between">
+                <div class="space-y-2.5">
+                  <div class="text-xs text-slate-400 font-mono font-medium">July 18, 2026 • 5 min read</div>
+                  <h3
+                    class="text-lg font-extrabold text-slate-900 group-hover:text-[#2563EB] transition-colors leading-snug">
+                    <a href="blog-detail.html">Why 30kW & 60kW High Power Fiber Lasers are Replacing Plasma Cutting</a>
+                  </h3>
+                  <p class="text-xs text-slate-600 leading-relaxed font-normal">
+                    Discover how high wattage fiber lasers cut gas consumption by 40% while doubling cutting speeds on
+                    thick metal plates.
+                  </p>
+                </div>
+                <a href="blog-detail.html"
+                  class="pt-3 border-t border-slate-100 flex items-center gap-1 text-xs font-bold text-[#2563EB] group-hover:gap-2 transition-all">
+                  <span>Read Article</span>
+                  <i data-lucide="chevron-right" class="w-4 h-4"></i>
+                </a>
+              </div>
+            </article>
           </div>
-          <a href="blog-detail.html" class="text-xs font-bold text-blue-600 hover:underline flex items-center gap-1 pt-2 border-t border-slate-100">
-            Read Article <i data-lucide="chevron-right" class="w-3.5 h-3.5"></i>
-          </a>
+
+          <!-- SLIDE 2 -->
+          <div class="swiper-slide">
+            <article class="card-custom card-hover overflow-hidden group flex flex-col h-full p-0">
+              <div class="h-52 bg-slate-900 relative overflow-hidden shrink-0">
+                <img src="assets/images/tube-machine.webp" alt="3D Tube Laser Cutting"
+                  class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 brightness-95" />
+                <div
+                  class="absolute top-3.5 left-3.5 px-3 py-1 rounded-full bg-slate-950/80 backdrop-blur-md border border-white/20 text-white text-[10px] font-mono uppercase font-bold tracking-wider">
+                  TUBE PROCESSING
+                </div>
+              </div>
+              <div class="p-6 space-y-3 flex-1 flex flex-col justify-between">
+                <div class="space-y-2.5">
+                  <div class="text-xs text-slate-400 font-mono font-medium">June 29, 2026 • 4 min read</div>
+                  <h3
+                    class="text-lg font-extrabold text-slate-900 group-hover:text-[#2563EB] transition-colors leading-snug">
+                    <a href="blog-detail.html">Understanding 3-Chuck Zero-Tailings Technology in CNC Tube Lasers</a>
+                  </h3>
+                  <p class="text-xs text-slate-600 leading-relaxed font-normal">
+                    How pneumatic 3-chuck clamping eliminates raw material waste and ensures perfect bevel joint
+                    preparation.
+                  </p>
+                </div>
+                <a href="blog-detail.html"
+                  class="pt-3 border-t border-slate-100 flex items-center gap-1 text-xs font-bold text-[#2563EB] group-hover:gap-2 transition-all">
+                  <span>Read Article</span>
+                  <i data-lucide="chevron-right" class="w-4 h-4"></i>
+                </a>
+              </div>
+            </article>
+          </div>
+
+          <!-- SLIDE 3 -->
+          <div class="swiper-slide">
+            <article class="card-custom card-hover overflow-hidden group flex flex-col h-full p-0">
+              <div class="h-52 bg-slate-900 relative overflow-hidden shrink-0">
+                <img src="assets/images/facility.png" alt="Assist Gas Selection"
+                  class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 brightness-95" />
+                <div
+                  class="absolute top-3.5 left-3.5 px-3 py-1 rounded-full bg-slate-950/80 backdrop-blur-md border border-white/20 text-white text-[10px] font-mono uppercase font-bold tracking-wider">
+                  PROCESS OPTIMIZATION
+                </div>
+              </div>
+              <div class="p-6 space-y-3 flex-1 flex flex-col justify-between">
+                <div class="space-y-2.5">
+                  <div class="text-xs text-slate-400 font-mono font-medium">May 14, 2026 • 6 min read</div>
+                  <h3
+                    class="text-lg font-extrabold text-slate-900 group-hover:text-[#2563EB] transition-colors leading-snug">
+                    <a href="blog-detail.html">Nitrogen vs Oxygen vs Air: Choosing the Right Laser Assist Gas</a>
+                  </h3>
+                  <p class="text-xs text-slate-600 leading-relaxed font-normal">
+                    Comparative analysis of cutting speed, oxide-free edge quality, and gas operational costs.
+                  </p>
+                </div>
+                <a href="blog-detail.html"
+                  class="pt-3 border-t border-slate-100 flex items-center gap-1 text-xs font-bold text-[#2563EB] group-hover:gap-2 transition-all">
+                  <span>Read Article</span>
+                  <i data-lucide="chevron-right" class="w-4 h-4"></i>
+                </a>
+              </div>
+            </article>
+          </div>
+
+          <!-- SLIDE 4 -->
+          <div class="swiper-slide">
+            <article class="card-custom card-hover overflow-hidden group flex flex-col h-full p-0">
+              <div class="h-52 bg-slate-900 relative overflow-hidden shrink-0">
+                <img src="assets/images/banner.png" alt="Smart Automation"
+                  class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 brightness-95" />
+                <div
+                  class="absolute top-3.5 left-3.5 px-3 py-1 rounded-full bg-slate-950/80 backdrop-blur-md border border-white/20 text-white text-[10px] font-mono uppercase font-bold tracking-wider">
+                  AUTOMATION & IOT
+                </div>
+              </div>
+              <div class="p-6 space-y-3 flex-1 flex flex-col justify-between">
+                <div class="space-y-2.5">
+                  <div class="text-xs text-slate-400 font-mono font-medium">April 22, 2026 • 7 min read</div>
+                  <h3
+                    class="text-lg font-extrabold text-slate-900 group-hover:text-[#2563EB] transition-colors leading-snug">
+                    <a href="blog-detail.html">Smart Factory Integration: Automated Loading & Unloading Systems</a>
+                  </h3>
+                  <p class="text-xs text-slate-600 leading-relaxed font-normal">
+                    Learn how tower storage automation and suction cup sheet loading maximize 24/7 continuous production
+                    uptime.
+                  </p>
+                </div>
+                <a href="blog-detail.html"
+                  class="pt-3 border-t border-slate-100 flex items-center gap-1 text-xs font-bold text-[#2563EB] group-hover:gap-2 transition-all">
+                  <span>Read Article</span>
+                  <i data-lucide="chevron-right" class="w-4 h-4"></i>
+                </a>
+              </div>
+            </article>
+          </div>
+
+          <!-- SLIDE 5 -->
+          <div class="swiper-slide">
+            <article class="card-custom card-hover overflow-hidden group flex flex-col h-full p-0">
+              <div class="h-52 bg-slate-900 relative overflow-hidden shrink-0">
+                <img src="assets/images/dns-hero-machine.png" alt="Nesting Software"
+                  class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 brightness-95" />
+                <div
+                  class="absolute top-3.5 left-3.5 px-3 py-1 rounded-full bg-slate-950/80 backdrop-blur-md border border-white/20 text-white text-[10px] font-mono uppercase font-bold tracking-wider">
+                  CNC SOFTWARE
+                </div>
+              </div>
+              <div class="p-6 space-y-3 flex-1 flex flex-col justify-between">
+                <div class="space-y-2.5">
+                  <div class="text-xs text-slate-400 font-mono font-medium">March 10, 2026 • 4 min read</div>
+                  <h3
+                    class="text-lg font-extrabold text-slate-900 group-hover:text-[#2563EB] transition-colors leading-snug">
+                    <a href="blog-detail.html">Nesting Optimization Software: Reducing Sheet Metal Scrap by 25%</a>
+                  </h3>
+                  <p class="text-xs text-slate-600 leading-relaxed font-normal">
+                    Explore AI-powered nesting algorithms that automatically layout complex parts to minimize material
+                    waste.
+                  </p>
+                </div>
+                <a href="blog-detail.html"
+                  class="pt-3 border-t border-slate-100 flex items-center gap-1 text-xs font-bold text-[#2563EB] group-hover:gap-2 transition-all">
+                  <span>Read Article</span>
+                  <i data-lucide="chevron-right" class="w-4 h-4"></i>
+                </a>
+              </div>
+            </article>
+          </div>
+
+          <!-- SLIDE 6 -->
+          <div class="swiper-slide">
+            <article class="card-custom card-hover overflow-hidden group flex flex-col h-full p-0">
+              <div class="h-52 bg-slate-900 relative overflow-hidden shrink-0">
+                <img src="assets/images/laser-bg-8.jpg" alt="Laser Protective Optics"
+                  class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 brightness-95" />
+                <div
+                  class="absolute top-3.5 left-3.5 px-3 py-1 rounded-full bg-slate-950/80 backdrop-blur-md border border-white/20 text-white text-[10px] font-mono uppercase font-bold tracking-wider">
+                  MAINTENANCE & SAFETY
+                </div>
+              </div>
+              <div class="p-6 space-y-3 flex-1 flex flex-col justify-between">
+                <div class="space-y-2.5">
+                  <div class="text-xs text-slate-400 font-mono font-medium">February 28, 2026 • 5 min read</div>
+                  <h3
+                    class="text-lg font-extrabold text-slate-900 group-hover:text-[#2563EB] transition-colors leading-snug">
+                    <a href="blog-detail.html">Laser Protective Optics Care: Preventing Thermal Lensing Issues</a>
+                  </h3>
+                  <p class="text-xs text-slate-600 leading-relaxed font-normal">
+                    Essential maintenance protocols for cleaning protective cover glasses and maintaining laser beam
+                    focus stability.
+                  </p>
+                </div>
+                <a href="blog-detail.html"
+                  class="pt-3 border-t border-slate-100 flex items-center gap-1 text-xs font-bold text-[#2563EB] group-hover:gap-2 transition-all">
+                  <span>Read Article</span>
+                  <i data-lucide="chevron-right" class="w-4 h-4"></i>
+                </a>
+              </div>
+            </article>
+          </div>
+
         </div>
 
-        <div class="bg-white rounded-2xl p-5 border border-slate-200/90 shadow-sm space-y-3 flex flex-col justify-between">
-          <div class="space-y-2">
-            <span class="text-[11px] font-mono font-bold text-blue-600 uppercase">Tube Cutting</span>
-            <h3 class="font-extrabold text-sm text-slate-900 hover:text-blue-600 transition-colors">
-              <a href="blog-detail.html">3D Bevel Tube Laser Cutting in Structural Fabrication</a>
-            </h3>
-            <p class="text-xs text-slate-600 line-clamp-2">Automatic multi-chuck processing for round and square steel pipes.</p>
-          </div>
-          <a href="blog-detail.html" class="text-xs font-bold text-blue-600 hover:underline flex items-center gap-1 pt-2 border-t border-slate-100">
-            Read Article <i data-lucide="chevron-right" class="w-3.5 h-3.5"></i>
-          </a>
-        </div>
-
-        <div class="bg-white rounded-2xl p-5 border border-slate-200/90 shadow-sm space-y-3 flex flex-col justify-between">
-          <div class="space-y-2">
-            <span class="text-[11px] font-mono font-bold text-blue-600 uppercase">Laser Welding</span>
-            <h3 class="font-extrabold text-sm text-slate-900 hover:text-blue-600 transition-colors">
-              <a href="blog-detail.html">Handheld Laser Welding vs Traditional TIG/MIG</a>
-            </h3>
-            <p class="text-xs text-slate-600 line-clamp-2">Why portable laser welders are 4x faster with zero post-grinding.</p>
-          </div>
-          <a href="blog-detail.html" class="text-xs font-bold text-blue-600 hover:underline flex items-center gap-1 pt-2 border-t border-slate-100">
-            Read Article <i data-lucide="chevron-right" class="w-3.5 h-3.5"></i>
-          </a>
-        </div>
-
+        <!-- Swiper Dots Pagination -->
+        <div class="swiper-pagination-blogs flex justify-center gap-1.5 pt-8"></div>
       </div>
+
     </div>
   </section>
 
@@ -901,6 +1090,9 @@
 
     </div>
   </div>
+
+  <!-- Swiper.js JS -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
 
   <!-- AOS (Animate On Scroll) Library JS -->
   <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
