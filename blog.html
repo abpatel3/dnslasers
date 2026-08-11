@@ -1,0 +1,883 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Laser Technology Blog & Technical Guides | DNS Lasers</title>
+  <meta name="description"
+    content="Explore expert articles, technical guides, ROI comparisons, and cutting charts for CNC fiber laser cutting machines, 3D tube lasers, and laser welders by DNS Lasers." />
+
+  <!-- Google Fonts: Inter & Outfit -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Outfit:wght@400;500;600;700;800;900&display=swap"
+    rel="stylesheet" />
+
+  <!-- AOS (Animate On Scroll) Library CSS -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" />
+
+  <!-- Compiled Tailwind CSS & Component Layer Design System -->
+  <link rel="stylesheet" href="assets/css/style.css" />
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body
+  class="bg-slate-50 text-slate-900 selection:bg-blue-600 selection:text-white font-sans antialiased overflow-x-hidden relative">
+
+  <!-- ==========================================================================
+       SECTION 1: TOP UTILITY HEADER BAR
+       ========================================================================== -->
+  <div id="top-utility-bar"
+    class="bg-slate-950 text-slate-300 text-xs font-medium py-2 px-4 sm:px-8 border-b border-slate-800/80 relative z-40">
+    <div class="container-custom flex justify-between items-center px-3">
+      <div class="flex items-center gap-4 text-slate-400 font-semibold">
+        <span class="flex items-center gap-1.5 text-blue-400">
+          <i data-lucide="map-pin" class="w-3.5 h-3.5"></i> Gandhinagar, Gujarat
+        </span>
+        <span class="hidden sm:inline-flex items-center gap-1.5 text-slate-400">
+          • ISO 9001:2015 Certified
+        </span>
+      </div>
+
+      <div class="flex items-center gap-4 sm:gap-6 font-bold text-xs">
+        <a href="assets/dns-Brochure.pdf" target="_blank" download class="hover:text-blue-400 transition-colors flex items-center gap-1.5 text-blue-400 font-extrabold">
+          <i data-lucide="file-text" class="w-3.5 h-3.5"></i> <span class="hidden xs:inline">Download</span> Brochure (PDF)
+        </a>
+        <a href="tel:+917383687273" class="hover:text-blue-400 transition-colors flex items-center gap-1.5">
+          <i data-lucide="phone" class="w-3.5 h-3.5 text-blue-400"></i> +91 73836 87273
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       SECTION 2: MAIN NAVIGATION BAR
+       ========================================================================== -->
+  <header id="main-header-nav" class="header-transparent relative z-50 w-full transition-all duration-300">
+    <div class="container-custom flex items-center justify-between px-3 py-2">
+
+      <!-- Brand Logo -->
+      <a href="index.html" class="flex items-center gap-3 shrink-0">
+        <img src="assets/images/dns-logo.png" alt="DNS Lasers Logo"
+          class="brand-logo-img h-10 xs:h-12 sm:h-16 w-auto object-contain transition-all duration-300" />
+      </a>
+
+      <!-- Navigation Links -->
+      <nav class="hidden lg:flex items-center gap-6 sm:gap-8 text-sm font-bold text-slate-900">
+        <a href="index.html" class="hover:text-blue-600 transition-colors py-2">Home</a>
+
+        <!-- Products Dropdown -->
+        <div class="relative group" id="mega-menu-trigger">
+          <a href="product.html" class="hover:text-blue-600 transition-colors py-2 flex items-center gap-1.5 font-bold cursor-pointer">
+            <span>Products</span>
+            <i data-lucide="chevron-down" class="w-4 h-4 text-slate-500 group-hover:text-blue-600 group-hover:rotate-180 transition-transform duration-300"></i>
+          </a>
+
+          <!-- Level 1 Main Dropdown Panel -->
+          <div id="mega-menu"
+            class="absolute top-full -left-24 sm:-left-32 w-72 xs:w-80 bg-white border border-slate-200/90 rounded-2xl p-2 shadow-2xl shadow-slate-900/10 opacity-0 pointer-events-none group-hover:opacity-100 group-hover:pointer-events-auto transition-all duration-200 translate-y-1 group-hover:translate-y-0 z-50 space-y-1 font-bold text-xs sm:text-sm text-slate-800">
+            
+            <!-- Item 1: Single Pallet Machine (With Submenu) -->
+            <div class="relative group/sub">
+              <a href="product-detail.html"
+                class="flex items-center justify-between px-4 py-3 rounded-xl hover:bg-blue-50/80 hover:text-blue-600 transition-colors group/item">
+                <span>Single Pallet Machine</span>
+                <i data-lucide="chevron-right" class="w-4 h-4 text-slate-400 group-hover/sub:text-blue-600 group-hover/sub:translate-x-0.5 transition-all"></i>
+              </a>
+
+              <!-- Level 2 Flyout Submenu -->
+              <div
+                class="absolute top-0 left-[calc(100%+6px)] w-72 xs:w-80 bg-white border border-slate-200/90 rounded-2xl p-2 shadow-2xl shadow-slate-900/10 opacity-0 pointer-events-none group-hover/sub:opacity-100 group-hover/sub:pointer-events-auto transition-all duration-200 translate-x-1 group-hover/sub:translate-x-0 z-50 space-y-1">
+                <a href="product-detail.html" class="block px-4 py-3 rounded-xl bg-blue-50 text-blue-600 font-bold transition-colors">
+                  Compact CNC Fiber Laser Machine
+                </a>
+                <a href="product.html#categories" class="block px-4 py-3 rounded-xl hover:bg-blue-50/80 hover:text-blue-600 transition-colors">
+                  Industrial CNC Fiber Laser Machine
+                </a>
+              </div>
+            </div>
+
+            <!-- Item 2: Double Pallet Machine (With Submenu) -->
+            <div class="relative group/sub">
+              <a href="product.html#categories"
+                class="flex items-center justify-between px-4 py-3 rounded-xl hover:bg-blue-50/80 hover:text-blue-600 transition-colors group/item">
+                <span>Double Pallet Machine</span>
+                <i data-lucide="chevron-right" class="w-4 h-4 text-slate-400 group-hover/sub:text-blue-600 group-hover/sub:translate-x-0.5 transition-all"></i>
+              </a>
+
+              <div
+                class="absolute top-0 left-[calc(100%+6px)] w-72 xs:w-80 bg-white border border-slate-200/90 rounded-2xl p-2 shadow-2xl shadow-slate-900/10 opacity-0 pointer-events-none group-hover/sub:opacity-100 group-hover/sub:pointer-events-auto transition-all duration-200 translate-x-1 group-hover/sub:translate-x-0 z-50 space-y-1">
+                <a href="product.html#categories" class="block px-4 py-3 rounded-xl hover:bg-blue-50/80 hover:text-blue-600 transition-colors">
+                  Open Type CNC Fiber Laser Machine
+                </a>
+                <a href="product.html#categories" class="block px-4 py-3 rounded-xl hover:bg-blue-50/80 hover:text-blue-600 transition-colors">
+                  Enclose Type CNC Fiber Laser Machine
+                </a>
+              </div>
+            </div>
+
+            <div>
+              <a href="product.html#categories"
+                class="block px-4 py-3 rounded-xl hover:bg-blue-50/80 hover:text-blue-600 transition-colors">
+                Large Format CNC Fiber Laser Machine
+              </a>
+            </div>
+
+            <div>
+              <a href="product.html#categories"
+                class="block px-4 py-3 rounded-xl hover:bg-blue-50/80 hover:text-blue-600 transition-colors">
+                Tube Laser Cutting Machine
+              </a>
+            </div>
+
+          </div>
+        </div>
+
+        <a href="about.html" class="hover:text-blue-600 transition-colors py-2">About Us</a>
+        <a href="blog.html" class="text-blue-600 font-extrabold py-2 border-b-2 border-blue-600">Blog</a>
+        <a href="contact.html" class="hover:text-blue-600 transition-colors py-2">Contact Us</a>
+      </nav>
+
+      <!-- Action Buttons & Mobile Hamburger Toggle -->
+      <div class="flex items-center gap-2.5">
+        <button
+          class="open-quote-modal inline-flex px-4 sm:px-6 py-2 sm:py-2.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-extrabold text-xs sm:text-sm shadow-md shadow-blue-600/20 hover:shadow-lg transition-all items-center gap-1.5 cursor-pointer min-h-[40px] sm:min-h-[44px]">
+          Request Quote <i data-lucide="arrow-right" class="w-4 h-4"></i>
+        </button>
+
+        <button id="mobile-menu-btn"
+          class="lg:hidden p-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-800 flex items-center justify-center min-w-[40px] min-h-[40px] sm:min-w-[44px] sm:min-h-[44px] cursor-pointer"
+          aria-label="Toggle Mobile Navigation">
+          <i data-lucide="menu" class="w-5 h-5 sm:w-6 sm:h-6"></i>
+        </button>
+      </div>
+
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Navigation -->
+  <div id="mobile-menu-drawer"
+    class="fixed inset-y-0 right-0 w-full sm:w-80 bg-white shadow-2xl z-[100] transform translate-x-full transition-transform duration-300 flex flex-col justify-between p-6 overflow-y-auto">
+    <div class="space-y-6">
+      <div class="flex items-center justify-between border-b border-slate-100 pb-4">
+        <img src="assets/images/dns-logo.png" alt="DNS Lasers" class="h-10 w-auto object-contain" />
+        <button id="close-mobile-menu"
+          class="p-2 rounded-xl bg-slate-100 text-slate-600 hover:bg-slate-200 cursor-pointer min-w-[44px] min-h-[44px] flex items-center justify-center"
+          aria-label="Close Mobile Menu">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+
+      <nav class="space-y-1 font-extrabold text-sm text-slate-900">
+        <a href="index.html" class="block py-2.5 px-4 rounded-xl hover:bg-blue-50 hover:text-blue-600 transition-colors">Home</a>
+        <a href="about.html" class="block py-2.5 px-4 rounded-xl hover:bg-blue-50 hover:text-blue-600 transition-colors">About Us</a>
+
+        <!-- Mobile Products Accordion Dropdown -->
+        <div class="space-y-1">
+          <button id="mobile-products-toggle" type="button"
+            class="w-full flex items-center justify-between py-2.5 px-4 rounded-xl hover:bg-blue-50 hover:text-blue-600 transition-colors text-left font-extrabold text-slate-900 cursor-pointer">
+            <span>Products</span>
+            <i data-lucide="chevron-down" id="mobile-products-icon" class="w-4 h-4 text-slate-500 transition-transform duration-300"></i>
+          </button>
+
+          <!-- Level 1 Products Submenu -->
+          <div id="mobile-products-menu" class="hidden pl-2 pr-1 space-y-1 border-l-2 border-blue-100 ml-4 py-1">
+            
+            <!-- Level 2: Single Pallet Machine Accordion -->
+            <div>
+              <button id="mobile-single-pallet-toggle" type="button"
+                class="w-full flex items-center justify-between py-2 px-3 rounded-lg hover:bg-blue-50 hover:text-blue-600 transition-colors text-left text-xs font-extrabold text-slate-800 cursor-pointer">
+                <span>Single Pallet Machine</span>
+                <i data-lucide="chevron-down" id="mobile-single-pallet-icon" class="w-3.5 h-3.5 text-slate-400 transition-transform duration-300"></i>
+              </button>
+
+              <div id="mobile-single-pallet-menu" class="hidden pl-2 space-y-1 border-l border-blue-200 ml-3 py-1 font-bold text-xs">
+                <a href="product-detail.html" class="block py-1.5 px-3 rounded-lg text-blue-600 bg-blue-50/80 font-extrabold">
+                  Compact CNC Fiber Laser Machine
+                </a>
+                <a href="product.html#categories" class="block py-1.5 px-3 rounded-lg text-slate-600 hover:text-blue-600 hover:bg-slate-50 transition-colors">
+                  Industrial CNC Fiber Laser Machine
+                </a>
+              </div>
+            </div>
+
+            <!-- Level 2: Double Pallet Machine Accordion -->
+            <div>
+              <button id="mobile-double-pallet-toggle" type="button"
+                class="w-full flex items-center justify-between py-2 px-3 rounded-lg hover:bg-blue-50 hover:text-blue-600 transition-colors text-left text-xs font-extrabold text-slate-800 cursor-pointer">
+                <span>Double Pallet Machine</span>
+                <i data-lucide="chevron-down" id="mobile-double-pallet-icon" class="w-3.5 h-3.5 text-slate-400 transition-transform duration-300"></i>
+              </button>
+
+              <div id="mobile-double-pallet-menu" class="hidden pl-2 space-y-1 border-l border-blue-200 ml-3 py-1 font-bold text-xs">
+                <a href="product.html#categories" class="block py-1.5 px-3 rounded-lg text-slate-600 hover:text-blue-600 hover:bg-slate-50 transition-colors">
+                  Open Type CNC Fiber Laser Machine
+                </a>
+                <a href="product.html#categories" class="block py-1.5 px-3 rounded-lg text-slate-600 hover:text-blue-600 hover:bg-slate-50 transition-colors">
+                  Enclose Type CNC Fiber Laser Machine
+                </a>
+              </div>
+            </div>
+
+            <!-- Level 2: Direct Links -->
+            <a href="product.html#categories" class="block py-2 px-3 rounded-lg text-xs font-extrabold text-slate-800 hover:text-blue-600 hover:bg-blue-50 transition-colors">
+              Large Format CNC Fiber Laser Machine
+            </a>
+            <a href="product.html#categories" class="block py-2 px-3 rounded-lg text-xs font-extrabold text-slate-800 hover:text-blue-600 hover:bg-blue-50 transition-colors">
+              Tube Laser Cutting Machine
+            </a>
+          </div>
+        </div>
+
+        <a href="blog.html" class="block py-2.5 px-4 rounded-xl bg-blue-50 text-blue-600 font-extrabold transition-colors">Blog</a>
+        <a href="contact.html" class="block py-2.5 px-4 rounded-xl hover:bg-blue-50 hover:text-blue-600 transition-colors">Contact Us</a>
+      </nav>
+    </div>
+
+    <div class="space-y-3 pt-6 border-t border-slate-100">
+      <button class="open-quote-modal btn-primary w-full flex items-center justify-center gap-2">
+        <span>Request Instant Quote</span>
+        <i data-lucide="arrow-right" class="w-4 h-4"></i>
+      </button>
+      <div class="text-center text-xs text-slate-500 font-medium">
+        Direct Line: <a href="tel:+917383687273" class="text-blue-600 font-bold">+91 73836 87273</a>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- ==========================================================================
+       SECTION 3: BLOG HERO BANNER
+       ========================================================================== -->
+  <section class="relative bg-slate-950 text-white pt-24 sm:pt-32 pb-16 sm:pb-20 overflow-hidden">
+    <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-blue-900/30 via-slate-950 to-slate-950 pointer-events-none"></div>
+    <div class="absolute top-0 right-1/4 w-96 h-96 bg-blue-600/10 rounded-full blur-3xl pointer-events-none"></div>
+
+    <div class="container-custom relative z-10 text-center space-y-5 max-w-3xl mx-auto px-4">
+      <div class="badge-custom mx-auto bg-blue-500/10 border-blue-500/30 text-blue-400">
+        <i data-lucide="book-open" class="w-4 h-4"></i>
+        <span>DNS LASERS KNOWLEDGE HUB</span>
+      </div>
+
+      <h1 class="text-3xl sm:text-5xl lg:text-6xl font-black text-white tracking-tight leading-tight">
+        Laser Insights & <span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 via-blue-200 to-indigo-300">Engineering Guides</span>
+      </h1>
+
+      <p class="text-slate-300 text-sm sm:text-base lg:text-lg leading-relaxed">
+        Stay updated with expert technical articles, cutting cost optimization, maintenance best practices, and ROI blueprints for modern metal fabricators.
+      </p>
+
+      <!-- Category Filter Pills -->
+      <div class="flex flex-wrap items-center justify-center gap-2 pt-4">
+        <button class="px-4 py-2 rounded-xl bg-blue-600 text-white text-xs sm:text-sm font-extrabold shadow-md transition-all">All Guides</button>
+        <button class="px-4 py-2 rounded-xl bg-slate-900 border border-slate-800 text-slate-300 hover:text-white hover:border-blue-500 text-xs sm:text-sm font-bold transition-all">Sheet Metal</button>
+        <button class="px-4 py-2 rounded-xl bg-slate-900 border border-slate-800 text-slate-300 hover:text-white hover:border-blue-500 text-xs sm:text-sm font-bold transition-all">Tube Lasers</button>
+        <button class="px-4 py-2 rounded-xl bg-slate-900 border border-slate-800 text-slate-300 hover:text-white hover:border-blue-500 text-xs sm:text-sm font-bold transition-all">Laser Welding</button>
+        <button class="px-4 py-2 rounded-xl bg-slate-900 border border-slate-800 text-slate-300 hover:text-white hover:border-blue-500 text-xs sm:text-sm font-bold transition-all">ROI & Cost</button>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ==========================================================================
+       SECTION 4: FEATURED SPOTLIGHT ARTICLE
+       ========================================================================== -->
+  <section class="py-12 sm:py-16 bg-white border-b border-slate-200">
+    <div class="container-custom px-4">
+      <div data-aos="fade-up" class="group bg-gradient-to-br from-slate-900 to-slate-950 rounded-3xl overflow-hidden shadow-2xl border border-slate-800 grid lg:grid-cols-12 items-stretch">
+        
+        <div class="lg:col-span-6 relative min-h-[280px] sm:min-h-[380px] overflow-hidden">
+          <img src="assets/images/hero-laser.png" alt="Fiber Laser vs CO2 Laser"
+            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" />
+          <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/20 to-transparent lg:hidden"></div>
+          <div class="absolute top-4 left-4 inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-xl bg-blue-600 text-white font-mono font-extrabold text-xs shadow-md">
+            <i data-lucide="sparkles" class="w-3.5 h-3.5"></i> FEATURED GUIDE
+          </div>
+        </div>
+
+        <div class="lg:col-span-6 p-6 sm:p-10 lg:p-12 flex flex-col justify-between space-y-6 text-white">
+          <div class="space-y-4">
+            <div class="flex items-center gap-3 text-xs text-blue-400 font-bold">
+              <span>Sheet Metal Technology</span>
+              <span>•</span>
+              <span>8 Min Read</span>
+              <span>•</span>
+              <span class="text-slate-400">August 2026</span>
+            </div>
+
+            <h2 class="text-2xl sm:text-3xl lg:text-4xl font-black text-white group-hover:text-blue-400 transition-colors leading-tight">
+              <a href="blog-detail.html">Fiber Laser vs CO2 Laser: The Ultimate 2026 Comparison for Sheet Metal Fabricators</a>
+            </h2>
+
+            <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
+              Explore electrical efficiency, maintenance costs, cutting speed on reflective metals, and total cost of ownership between fiber laser technology and legacy CO2 systems.
+            </p>
+          </div>
+
+          <div class="pt-2 flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-t border-slate-800">
+            <div class="flex items-center gap-3">
+              <div class="w-10 h-10 rounded-full bg-blue-600/30 border border-blue-500/50 flex items-center justify-center text-blue-400 font-black text-sm">
+                DNS
+              </div>
+              <div>
+                <div class="text-sm font-bold text-white">DNS Lasers Engineering</div>
+                <div class="text-xs text-slate-400">ISO 9001:2015 Certified Experts</div>
+              </div>
+            </div>
+
+            <a href="blog-detail.html"
+              class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-extrabold text-xs sm:text-sm transition-all shadow-md group/btn shrink-0">
+              <span>Read Full Guide</span>
+              <i data-lucide="arrow-right" class="w-4 h-4 group-hover/btn:translate-x-1 transition-transform"></i>
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ==========================================================================
+       SECTION 5: ALL BLOG ARTICLES GRID
+       ========================================================================== -->
+  <section class="section-padding bg-slate-50">
+    <div class="container-custom px-4 space-y-12">
+
+      <div class="section-header">
+        <div class="badge-custom">
+          <i data-lucide="layers" class="w-4 h-4 text-blue-600"></i>
+          <span>LATEST ARTICLES</span>
+        </div>
+        <h2 class="section-title">Explore Engineering & Application Guides</h2>
+        <p class="section-subtitle">
+          In-depth technical knowledge curated by DNS Lasers application engineers.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+        <!-- ARTICLE CARD 1 -->
+        <article data-aos="fade-up" class="group bg-white rounded-3xl overflow-hidden border border-slate-200/90 shadow-md hover:shadow-2xl transition-all duration-300 flex flex-col justify-between">
+          <div>
+            <div class="relative h-56 overflow-hidden bg-slate-950">
+              <img src="assets/images/compact-cnc-fiber-laser-machine.png" alt="How to Choose Fiber Laser Power"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+              <div class="absolute top-3.5 left-3.5 px-3 py-1 rounded-lg bg-slate-900/90 backdrop-blur-md text-blue-400 text-xs font-mono font-bold border border-slate-700">
+                Machine Selection
+              </div>
+            </div>
+
+            <div class="p-6 space-y-3">
+              <div class="flex items-center gap-2 text-xs text-slate-500 font-bold">
+                <i data-lucide="clock" class="w-3.5 h-3.5 text-blue-600"></i> 6 Min Read
+                <span>•</span>
+                <span>July 2026</span>
+              </div>
+              <h3 class="text-lg font-black text-slate-900 group-hover:text-blue-600 transition-colors leading-snug">
+                <a href="blog-detail.html">How to Choose the Right Fiber Laser Power (1kW to 30kW) for Your Factory</a>
+              </h3>
+              <p class="text-slate-600 text-xs sm:text-sm leading-relaxed line-clamp-3">
+                A comprehensive guide matching laser wattage to sheet metal thicknesses in Mild Steel, Stainless Steel, Aluminum, and Brass with cutting speed charts.
+              </p>
+            </div>
+          </div>
+
+          <div class="px-6 pb-6 pt-3 border-t border-slate-100 flex items-center justify-between">
+            <span class="text-xs font-extrabold text-blue-600 group-hover:underline flex items-center gap-1">
+              Read Guide <i data-lucide="chevron-right" class="w-4 h-4"></i>
+            </span>
+            <span class="text-xs text-slate-400 font-medium">By Application Team</span>
+          </div>
+        </article>
+
+        <!-- ARTICLE CARD 2 -->
+        <article data-aos="fade-up" data-aos-delay="100" class="group bg-white rounded-3xl overflow-hidden border border-slate-200/90 shadow-md hover:shadow-2xl transition-all duration-300 flex flex-col justify-between">
+          <div>
+            <div class="relative h-56 overflow-hidden bg-slate-950">
+              <img src="assets/images/high-speed-tube-cutting-machine.jpg" alt="3D Tube Laser Cutting"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+              <div class="absolute top-3.5 left-3.5 px-3 py-1 rounded-lg bg-slate-900/90 backdrop-blur-md text-blue-400 text-xs font-mono font-bold border border-slate-700">
+                Tube & Pipe
+              </div>
+            </div>
+
+            <div class="p-6 space-y-3">
+              <div class="flex items-center gap-2 text-xs text-slate-500 font-bold">
+                <i data-lucide="clock" class="w-3.5 h-3.5 text-blue-600"></i> 7 Min Read
+                <span>•</span>
+                <span>July 2026</span>
+              </div>
+              <h3 class="text-lg font-black text-slate-900 group-hover:text-blue-600 transition-colors leading-snug">
+                <a href="blog-detail.html">3D Bevel Tube Laser Cutting: Boosting Productivity in Structural Fabrication</a>
+              </h3>
+              <p class="text-slate-600 text-xs sm:text-sm leading-relaxed line-clamp-3">
+                How multi-chuck automatic tube laser cutters eliminate manual drilling, sawing, and bevel preparation for heavy industrial piping and architectural steel.
+              </p>
+            </div>
+          </div>
+
+          <div class="px-6 pb-6 pt-3 border-t border-slate-100 flex items-center justify-between">
+            <span class="text-xs font-extrabold text-blue-600 group-hover:underline flex items-center gap-1">
+              Read Guide <i data-lucide="chevron-right" class="w-4 h-4"></i>
+            </span>
+            <span class="text-xs text-slate-400 font-medium">By R&D Team</span>
+          </div>
+        </article>
+
+        <!-- ARTICLE CARD 3 -->
+        <article data-aos="fade-up" data-aos-delay="200" class="group bg-white rounded-3xl overflow-hidden border border-slate-200/90 shadow-md hover:shadow-2xl transition-all duration-300 flex flex-col justify-between">
+          <div>
+            <div class="relative h-56 overflow-hidden bg-slate-950">
+              <img src="assets/images/welding-machine.webp" alt="Handheld Fiber Laser Welding"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+              <div class="absolute top-3.5 left-3.5 px-3 py-1 rounded-lg bg-slate-900/90 backdrop-blur-md text-blue-400 text-xs font-mono font-bold border border-slate-700">
+                Laser Welding
+              </div>
+            </div>
+
+            <div class="p-6 space-y-3">
+              <div class="flex items-center gap-2 text-xs text-slate-500 font-bold">
+                <i data-lucide="clock" class="w-3.5 h-3.5 text-blue-600"></i> 5 Min Read
+                <span>•</span>
+                <span>June 2026</span>
+              </div>
+              <h3 class="text-lg font-black text-slate-900 group-hover:text-blue-600 transition-colors leading-snug">
+                <a href="blog-detail.html">Handheld Fiber Laser Welding: Replacing Traditional TIG/MIG with 4x Speed</a>
+              </h3>
+              <p class="text-slate-600 text-xs sm:text-sm leading-relaxed line-clamp-3">
+                Discover how portable 3-in-1 laser welders produce distortion-free aesthetic seams with zero post-grinding requirements across thin sheet assemblies.
+              </p>
+            </div>
+          </div>
+
+          <div class="px-6 pb-6 pt-3 border-t border-slate-100 flex items-center justify-between">
+            <span class="text-xs font-extrabold text-blue-600 group-hover:underline flex items-center gap-1">
+              Read Guide <i data-lucide="chevron-right" class="w-4 h-4"></i>
+            </span>
+            <span class="text-xs text-slate-400 font-medium">By Process Engineers</span>
+          </div>
+        </article>
+
+        <!-- ARTICLE CARD 4 -->
+        <article data-aos="fade-up" class="group bg-white rounded-3xl overflow-hidden border border-slate-200/90 shadow-md hover:shadow-2xl transition-all duration-300 flex flex-col justify-between">
+          <div>
+            <div class="relative h-56 overflow-hidden bg-slate-950">
+              <img src="assets/images/industrial-cnc-fiber-laser-machine.jpg" alt="Air vs Nitrogen Assist Gas"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+              <div class="absolute top-3.5 left-3.5 px-3 py-1 rounded-lg bg-slate-900/90 backdrop-blur-md text-blue-400 text-xs font-mono font-bold border border-slate-700">
+                Cost Optimization
+              </div>
+            </div>
+
+            <div class="p-6 space-y-3">
+              <div class="flex items-center gap-2 text-xs text-slate-500 font-bold">
+                <i data-lucide="clock" class="w-3.5 h-3.5 text-blue-600"></i> 6 Min Read
+                <span>•</span>
+                <span>June 2026</span>
+              </div>
+              <h3 class="text-lg font-black text-slate-900 group-hover:text-blue-600 transition-colors leading-snug">
+                <a href="blog-detail.html">Air Assist vs Nitrogen Assist Cutting: Cost Comparison & Quality Breakdown</a>
+              </h3>
+              <p class="text-slate-600 text-xs sm:text-sm leading-relaxed line-clamp-3">
+                High-pressure compressed air cutting can save up to 70% of assist gas costs on mild steel and thin stainless steel without sacrificing edge precision.
+              </p>
+            </div>
+          </div>
+
+          <div class="px-6 pb-6 pt-3 border-t border-slate-100 flex items-center justify-between">
+            <span class="text-xs font-extrabold text-blue-600 group-hover:underline flex items-center gap-1">
+              Read Guide <i data-lucide="chevron-right" class="w-4 h-4"></i>
+            </span>
+            <span class="text-xs text-slate-400 font-medium">By Cost Analysts</span>
+          </div>
+        </article>
+
+        <!-- ARTICLE CARD 5 -->
+        <article data-aos="fade-up" data-aos-delay="100" class="group bg-white rounded-3xl overflow-hidden border border-slate-200/90 shadow-md hover:shadow-2xl transition-all duration-300 flex flex-col justify-between">
+          <div>
+            <div class="relative h-56 overflow-hidden bg-slate-950">
+              <img src="assets/images/enclose-type-cnc-fiber-laser-machine.jpg" alt="Preventive Maintenance Checklist"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+              <div class="absolute top-3.5 left-3.5 px-3 py-1 rounded-lg bg-slate-900/90 backdrop-blur-md text-blue-400 text-xs font-mono font-bold border border-slate-700">
+                Maintenance Guide
+              </div>
+            </div>
+
+            <div class="p-6 space-y-3">
+              <div class="flex items-center gap-2 text-xs text-slate-500 font-bold">
+                <i data-lucide="clock" class="w-3.5 h-3.5 text-blue-600"></i> 8 Min Read
+                <span>•</span>
+                <span>May 2026</span>
+              </div>
+              <h3 class="text-lg font-black text-slate-900 group-hover:text-blue-600 transition-colors leading-snug">
+                <a href="blog-detail.html">Daily & Preventive Maintenance Checklist for High-Power CNC Fiber Lasers</a>
+              </h3>
+              <p class="text-slate-600 text-xs sm:text-sm leading-relaxed line-clamp-3">
+                Protect your optical lenses, chiller water circuits, auto-lube rails, and laser source lifetime with this certified daily and monthly maintenance routine.
+              </p>
+            </div>
+          </div>
+
+          <div class="px-6 pb-6 pt-3 border-t border-slate-100 flex items-center justify-between">
+            <span class="text-xs font-extrabold text-blue-600 group-hover:underline flex items-center gap-1">
+              Read Guide <i data-lucide="chevron-right" class="w-4 h-4"></i>
+            </span>
+            <span class="text-xs text-slate-400 font-medium">By Field Engineers</span>
+          </div>
+        </article>
+
+        <!-- ARTICLE CARD 6 -->
+        <article data-aos="fade-up" data-aos-delay="200" class="group bg-white rounded-3xl overflow-hidden border border-slate-200/90 shadow-md hover:shadow-2xl transition-all duration-300 flex flex-col justify-between">
+          <div>
+            <div class="relative h-56 overflow-hidden bg-slate-950">
+              <img src="assets/images/open-type-cnc-fiber-laser-machine.png" alt="Calculating ROI on Double Pallet Machines"
+                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+              <div class="absolute top-3.5 left-3.5 px-3 py-1 rounded-lg bg-slate-900/90 backdrop-blur-md text-blue-400 text-xs font-mono font-bold border border-slate-700">
+                ROI Analysis
+              </div>
+            </div>
+
+            <div class="p-6 space-y-3">
+              <div class="flex items-center gap-2 text-xs text-slate-500 font-bold">
+                <i data-lucide="clock" class="w-3.5 h-3.5 text-blue-600"></i> 6 Min Read
+                <span>•</span>
+                <span>May 2026</span>
+              </div>
+              <h3 class="text-lg font-black text-slate-900 group-hover:text-blue-600 transition-colors leading-snug">
+                <a href="blog-detail.html">Calculating ROI on Dual Exchange Pallet Fiber Laser Machines</a>
+              </h3>
+              <p class="text-slate-600 text-xs sm:text-sm leading-relaxed line-clamp-3">
+                How 15-second automatic shuttle tables increase beam duty cycle to over 85%, cutting turnaround time and paying back machine investment in under 14 months.
+              </p>
+            </div>
+          </div>
+
+          <div class="px-6 pb-6 pt-3 border-t border-slate-100 flex items-center justify-between">
+            <span class="text-xs font-extrabold text-blue-600 group-hover:underline flex items-center gap-1">
+              Read Guide <i data-lucide="chevron-right" class="w-4 h-4"></i>
+            </span>
+            <span class="text-xs text-slate-400 font-medium">By Finance & Tech Team</span>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ==========================================================================
+       SECTION 6: NEWSLETTER & TECHNICAL CATALOG CTA
+       ========================================================================== -->
+  <section class="py-16 bg-slate-950 text-white relative overflow-hidden border-t border-slate-800">
+    <div class="container-custom px-4 relative z-10 max-w-4xl mx-auto text-center space-y-6">
+      <div class="badge-custom mx-auto bg-blue-500/10 border-blue-500/30 text-blue-400">
+        <i data-lucide="mail" class="w-4 h-4"></i>
+        <span>TECHNICAL NEWSLETTER</span>
+      </div>
+
+      <h2 class="text-2xl sm:text-4xl font-black tracking-tight text-white">
+        Download Factory Case Studies & Cutting Feasibility Charts
+      </h2>
+
+      <p class="text-slate-300 text-sm sm:text-base max-w-2xl mx-auto">
+        Join 5,000+ manufacturing heads and workshop owners who receive monthly fiber laser cutting parameters, power benchmarks, and material updates directly from our engineering labs.
+      </p>
+
+      <div class="flex flex-col sm:flex-row items-center justify-center gap-3 pt-2">
+        <a href="assets/dns-Brochure.pdf" target="_blank" download
+          class="btn-primary inline-flex items-center gap-2 px-8 py-3.5 text-sm sm:text-base">
+          <i data-lucide="file-text" class="w-4 h-4"></i>
+          <span>Download Machine Catalog (PDF)</span>
+        </a>
+        <button class="open-quote-modal px-8 py-3.5 rounded-2xl bg-slate-900 hover:bg-slate-800 border border-slate-700 text-white font-extrabold text-sm sm:text-base transition-all cursor-pointer">
+          Request Sample Cutting Test
+        </button>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ==========================================================================
+       SECTION 7: HIGH-CONTRAST PREMIUM CORPORATE FOOTER
+       ========================================================================== -->
+  <footer class="bg-slate-950 border-t border-slate-800 text-slate-200 text-sm sm:text-base pt-16 sm:pt-20 pb-12 relative overflow-hidden">
+    <div class="absolute top-0 left-1/4 w-96 h-96 bg-blue-600/10 rounded-full blur-3xl pointer-events-none"></div>
+    <div class="absolute bottom-0 right-1/4 w-96 h-96 bg-indigo-600/10 rounded-full blur-3xl pointer-events-none"></div>
+
+    <div class="container-custom space-y-14 relative z-10 px-4">
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 lg:gap-12">
+
+        <!-- COLUMN 1: BRANDING & ABOUT -->
+        <div class="lg:col-span-4 space-y-5">
+          <a href="index.html" class="inline-block">
+            <img src="assets/images/DNS Light BG.png" alt="DNS Lasers Logo" class="h-11 w-auto object-contain" />
+          </a>
+
+          <p class="text-slate-300 text-sm sm:text-base leading-relaxed font-normal max-w-sm">
+            DNS Lasers (Vishwak Technologies Pvt. Ltd.) is India's premier manufacturer of high-precision CNC fiber laser sheet cutters, 3D tube processing systems, and portable laser welders.
+          </p>
+
+          <div class="inline-flex items-center gap-2.5 px-4 py-2 rounded-xl bg-slate-900 border border-slate-800 text-blue-400 text-xs sm:text-sm font-mono font-bold shadow-sm">
+            <i data-lucide="shield-check" class="w-4 h-4 text-blue-400 shrink-0"></i>
+            <span class="text-slate-200">ISO 9001:2015 Certified • CE Quality</span>
+          </div>
+
+          <div class="flex items-center gap-3 pt-2">
+            <a href="tel:+917383687273" aria-label="Call Us"
+              class="w-10 h-10 rounded-xl bg-slate-900 border border-slate-800 text-slate-200 hover:text-white hover:bg-blue-600 hover:border-blue-600 flex items-center justify-center transition-all shadow-sm">
+              <i data-lucide="phone" class="w-4 h-4"></i>
+            </a>
+            <a href="mailto:sales@dnslasers.com" aria-label="Email Us"
+              class="w-10 h-10 rounded-xl bg-slate-900 border border-slate-800 text-slate-200 hover:text-white hover:bg-blue-600 hover:border-blue-600 flex items-center justify-center transition-all shadow-sm">
+              <i data-lucide="mail" class="w-4 h-4"></i>
+            </a>
+            <a href="https://wa.me/917383687273" aria-label="WhatsApp Us"
+              class="w-10 h-10 rounded-xl bg-slate-900 border border-slate-800 text-slate-200 hover:text-white hover:bg-emerald-600 hover:border-emerald-600 flex items-center justify-center transition-all shadow-sm">
+              <i data-lucide="message-circle" class="w-4 h-4"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- COLUMN 2: PRODUCTS LINEUP -->
+        <div class="lg:col-span-3 space-y-4">
+          <h4 class="text-white font-extrabold uppercase tracking-wider text-xs sm:text-sm font-mono flex items-center gap-2 mb-3">
+            <span class="w-2 h-2 rounded-full bg-blue-500"></span>
+            <span>Products Lineup</span>
+          </h4>
+          <ul class="space-y-3 text-sm font-medium">
+            <li>
+              <a href="product-detail.html"
+                class="text-slate-300 hover:text-blue-400 hover:translate-x-1 flex items-center gap-2 transition-all duration-300 group">
+                <i data-lucide="chevron-right" class="w-4 h-4 text-slate-500 group-hover:text-blue-400"></i>
+                <span>Compact Fiber Laser</span>
+              </a>
+            </li>
+            <li>
+              <a href="product.html#categories"
+                class="text-slate-300 hover:text-blue-400 hover:translate-x-1 flex items-center gap-2 transition-all duration-300 group">
+                <i data-lucide="chevron-right" class="w-4 h-4 text-slate-500 group-hover:text-blue-400"></i>
+                <span>Industrial High-Power Fiber Laser</span>
+              </a>
+            </li>
+            <li>
+              <a href="product.html#categories"
+                class="text-slate-300 hover:text-blue-400 hover:translate-x-1 flex items-center gap-2 transition-all duration-300 group">
+                <i data-lucide="chevron-right" class="w-4 h-4 text-slate-500 group-hover:text-blue-400"></i>
+                <span>Open Type Double Pallet Cutter</span>
+              </a>
+            </li>
+            <li>
+              <a href="product.html#categories"
+                class="text-slate-300 hover:text-blue-400 hover:translate-x-1 flex items-center gap-2 transition-all duration-300 group">
+                <i data-lucide="chevron-right" class="w-4 h-4 text-slate-500 group-hover:text-blue-400"></i>
+                <span>Enclose Type Exchange Pallet</span>
+              </a>
+            </li>
+            <li>
+              <a href="product.html#categories"
+                class="text-slate-300 hover:text-blue-400 hover:translate-x-1 flex items-center gap-2 transition-all duration-300 group">
+                <i data-lucide="chevron-right" class="w-4 h-4 text-slate-500 group-hover:text-blue-400"></i>
+                <span>3D CNC Tube Laser Cutter</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- COLUMN 3: QUICK LINKS -->
+        <div class="lg:col-span-2 space-y-4">
+          <h4 class="text-white font-extrabold uppercase tracking-wider text-xs sm:text-sm font-mono flex items-center gap-2 mb-3">
+            <span class="w-2 h-2 rounded-full bg-blue-500"></span>
+            <span>Quick Links</span>
+          </h4>
+          <ul class="space-y-3 text-sm font-medium">
+            <li>
+              <a href="index.html"
+                class="text-slate-300 hover:text-blue-400 hover:translate-x-1 flex items-center gap-2 transition-all duration-300 group">
+                <i data-lucide="chevron-right" class="w-4 h-4 text-slate-500 group-hover:text-blue-400"></i>
+                <span>Home</span>
+              </a>
+            </li>
+            <li>
+              <a href="about.html"
+                class="text-slate-300 hover:text-blue-400 hover:translate-x-1 flex items-center gap-2 transition-all duration-300 group">
+                <i data-lucide="chevron-right" class="w-4 h-4 text-slate-500 group-hover:text-blue-400"></i>
+                <span>About Us</span>
+              </a>
+            </li>
+            <li>
+              <a href="contact.html"
+                class="text-slate-300 hover:text-blue-400 hover:translate-x-1 flex items-center gap-2 transition-all duration-300 group">
+                <i data-lucide="chevron-right" class="w-4 h-4 text-slate-500 group-hover:text-blue-400"></i>
+                <span>Contact Us</span>
+              </a>
+            </li>
+            <li>
+              <a href="product.html"
+                class="text-slate-300 hover:text-blue-400 hover:translate-x-1 flex items-center gap-2 transition-all duration-300 group">
+                <i data-lucide="chevron-right" class="w-4 h-4 text-slate-500 group-hover:text-blue-400"></i>
+                <span>Our Products</span>
+              </a>
+            </li>
+            <li>
+              <a href="blog.html"
+                class="text-blue-400 font-extrabold hover:translate-x-1 flex items-center gap-2 transition-all duration-300 group">
+                <i data-lucide="chevron-right" class="w-4 h-4 text-blue-400"></i>
+                <span>Blog & Insights</span>
+              </a>
+            </li>
+            <li>
+              <a href="index.html#industries"
+                class="text-slate-300 hover:text-blue-400 hover:translate-x-1 flex items-center gap-2 transition-all duration-300 group">
+                <i data-lucide="chevron-right" class="w-4 h-4 text-slate-500 group-hover:text-blue-400"></i>
+                <span>Industries We Serve</span>
+              </a>
+            </li>
+            <li>
+              <a href="assets/dns-Brochure.pdf" target="_blank" download
+                class="text-blue-400 font-extrabold hover:underline hover:translate-x-1 flex items-center gap-2 transition-all duration-300 group">
+                <i data-lucide="file-text" class="w-4 h-4 text-blue-400"></i>
+                <span>Brochure (PDF)</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- COLUMN 4: FACTORY HQ LOCATION -->
+        <div class="lg:col-span-3 space-y-4">
+          <h4 class="text-white font-extrabold uppercase tracking-wider text-xs sm:text-sm font-mono flex items-center gap-2 mb-3">
+            <span class="w-2 h-2 rounded-full bg-blue-500"></span>
+            <span>Factory & HQ Address</span>
+          </h4>
+
+          <div class="space-y-3.5 text-xs sm:text-sm leading-relaxed">
+            <div class="flex items-start gap-3 text-slate-200">
+              <i data-lucide="map-pin" class="w-4 h-4 text-blue-400 shrink-0 mt-1"></i>
+              <span class="font-normal text-slate-200">
+                <strong>Infinity Estate</strong>, Plot No. 14, Infinity Radial Estate, Nr Phase-3 GIDC, Chhatral-Bileshwarpura Road, Chhatral, Kalol, Gandhinagar, Gujarat - 382729
+              </span>
+            </div>
+
+            <div class="flex items-start gap-3 pt-1">
+              <i data-lucide="phone-call" class="w-4 h-4 text-blue-400 shrink-0 mt-0.5"></i>
+              <div class="flex flex-col gap-1 font-bold">
+                <a href="tel:+917383687273" class="text-white hover:text-blue-400 transition-colors">+91 73836 87273</a>
+                <a href="tel:+916351002118" class="text-white hover:text-blue-400 transition-colors">+91 63510 02118</a>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-3">
+              <i data-lucide="mail" class="w-4 h-4 text-blue-400 shrink-0 mt-0.5"></i>
+              <div class="flex flex-col gap-0.5">
+                <a href="mailto:sales@dnslasers.com" class="text-blue-400 font-bold hover:underline">sales@dnslasers.com</a>
+                <a href="mailto:dnslaser24@gmail.com" class="text-slate-300 hover:text-white font-medium">dnslaser24@gmail.com</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="pt-8 border-t border-slate-900 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs sm:text-sm text-slate-400 font-medium">
+        <div>
+          &copy; 2026 <span class="text-white font-extrabold">DNS Lasers</span> (Vishwak Technologies Pvt. Ltd.). All rights reserved.
+        </div>
+        <div class="flex flex-wrap items-center gap-6 text-slate-300">
+          <a href="privacy-policy.html" class="hover:text-white transition-colors">Privacy Policy</a>
+          <a href="terms-of-service.html" class="hover:text-white transition-colors">Terms of Service</a>
+          <a href="#" class="hover:text-white transition-colors">ISO 9001 Compliance</a>
+        </div>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- ==========================================================================
+       MODAL: FACTORY DIRECT QUOTE FORM
+       ========================================================================== -->
+  <div id="quote-modal"
+    class="fixed inset-0 bg-slate-950/80 backdrop-blur-md z-[100] hidden items-center justify-center p-3 sm:p-4 overflow-y-auto">
+    <div
+      class="bg-white rounded-2xl sm:rounded-3xl p-5 sm:p-8 max-w-lg w-full max-h-[90vh] overflow-y-auto shadow-2xl border border-slate-200 relative my-auto modal-content-box">
+
+      <button id="close-quote-modal"
+        class="close-quote-modal absolute top-4 right-4 sm:top-5 sm:right-5 w-9 h-9 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-600 flex items-center justify-center transition-colors min-w-[36px] min-h-[36px] cursor-pointer"
+        aria-label="Close Quote Modal">
+        <i data-lucide="x" class="w-4 h-4"></i>
+      </button>
+
+      <div class="space-y-1.5 mb-5">
+        <div class="badge-custom">
+          <i data-lucide="zap" class="w-3.5 h-3.5"></i> Direct Factory Inquiry
+        </div>
+        <h3 class="text-xl sm:text-2xl font-black text-slate-900 tracking-tight">Request Machine Quote</h3>
+        <p class="text-slate-500 text-xs font-medium">Receive pricing specs, layout drawing & ROI feasibility within 2
+          business hours.</p>
+      </div>
+
+      <form class="space-y-4">
+        <div>
+          <label class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1.5">Full Name *</label>
+          <input type="text" placeholder="e.g. Rajesh Patel" required
+            class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-200 text-slate-900 text-sm focus:outline-none focus:border-[#2563EB] focus:bg-white transition-all font-medium" />
+        </div>
+
+        <div class="grid grid-cols-2 gap-3">
+          <div>
+            <label class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1.5">Phone / WhatsApp
+              *</label>
+            <input type="tel" placeholder="+91 98765 43210" required
+              class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-200 text-slate-900 text-sm focus:outline-none focus:border-[#2563EB] focus:bg-white transition-all font-medium" />
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1.5">Work Email *</label>
+            <input type="email" placeholder="name@company.com" required
+              class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-200 text-slate-900 text-sm focus:outline-none focus:border-[#2563EB] focus:bg-white transition-all font-medium" />
+          </div>
+        </div>
+
+        <div>
+          <label class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1.5">Machine Interest
+            *</label>
+          <select
+            class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-200 text-slate-900 text-sm focus:outline-none focus:border-[#2563EB] focus:bg-white transition-all font-medium">
+            <option>Sheet Metal CNC Fiber Laser (1kW - 60kW)</option>
+            <option>3D CNC Tube Laser Cutting System</option>
+            <option>Handheld 3-in-1 Laser Welder & Cleaner</option>
+            <option>Large Format Custom Laser Machine</option>
+          </select>
+        </div>
+
+        <div>
+          <label class="block text-xs font-bold text-slate-700 uppercase tracking-wider mb-1.5">Cutting Requirements /
+            Message</label>
+          <textarea rows="3" placeholder="Specify sheet thickness, material type (MS, SS, Aluminum), or questions..."
+            class="w-full px-4 py-3 rounded-xl bg-slate-50 border border-slate-200 text-slate-900 text-sm focus:outline-none focus:border-[#2563EB] focus:bg-white transition-all font-medium"></textarea>
+        </div>
+
+        <button type="submit" class="btn-primary w-full py-4 text-center justify-center">
+          <span>Submit Quote Request</span>
+          <i data-lucide="send" class="w-4 h-4"></i>
+        </button>
+
+        <p class="text-[11px] text-slate-400 text-center font-medium pt-1">
+          🔒 Your information is confidential & protected under ISO 9001 privacy policies.
+        </p>
+      </form>
+
+    </div>
+  </div>
+
+  <!-- AOS (Animate On Scroll) Library JS -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+
+  <!-- Custom Site JS Script -->
+  <script src="assets/js/main.js"></script>
+</body>
+
+</html>
