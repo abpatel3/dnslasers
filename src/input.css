@@ -1,0 +1,328 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: "Manrope", "Red Hat Display", sans-serif;
+    -webkit-text-size-adjust: 100%;
+    touch-action: manipulation;
+  }
+  body {
+    background-color: #ffffff;
+    color: #0f172a;
+    overflow-x: hidden;
+    width: 100%;
+    min-width: 320px;
+  }
+  img,
+  svg,
+  video,
+  canvas {
+    max-width: 100%;
+    height: auto;
+  }
+}
+
+@layer components {
+  /* Layout Standards */
+  .container-custom {
+    @apply container mx-auto px-4 sm:px-6 lg:px-8 max-w-[1340px] w-full overflow-hidden sm:overflow-visible;
+  }
+
+  .section-padding {
+    @apply py-12 sm:py-20 lg:py-28 relative overflow-hidden;
+  }
+
+  .section-header {
+    @apply relative text-center max-w-3xl mx-auto mb-8 sm:mb-12 lg:mb-16 space-y-3 sm:space-y-4 z-10 px-2;
+  }
+
+  .section-title {
+    @apply text-xl sm:text-3xl lg:text-4xl text-slate-900 font-black tracking-tight leading-[1.2];
+  }
+
+  .section-subtitle {
+    @apply text-slate-500 text-xs sm:text-base leading-relaxed font-normal max-w-2xl mx-auto;
+  }
+
+  /* Cards Design System */
+  .card-custom {
+    @apply bg-white rounded-2xl sm:rounded-3xl p-5 sm:p-7 border border-slate-200/90 shadow-md transition-all duration-300;
+  }
+
+  .card-hover {
+    @apply hover:shadow-xl hover:-translate-y-1.5 transition-all duration-300;
+  }
+
+  .glass-card {
+    @apply bg-white/80 backdrop-blur-md border border-slate-200/80 rounded-3xl p-6 sm:p-8 shadow-xl;
+  }
+
+  /* Badges Design System */
+  .badge-custom {
+    @apply inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-blue-50 border border-blue-200/80 text-blue-600 font-bold text-xs tracking-widest uppercase shadow-sm max-w-full overflow-hidden;
+  }
+
+  .badge-red {
+    @apply inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-red-50 border border-red-200/80 text-red-600 font-bold text-xs tracking-widest uppercase shadow-sm max-w-full overflow-hidden;
+  }
+
+  /* Buttons Design System with Minimum 44px Touch Targets */
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2.5 px-6 sm:px-8 py-3.5 sm:py-4 rounded-xl sm:rounded-2xl bg-blue-600 hover:bg-blue-700 text-white font-extrabold text-xs sm:text-base min-h-[44px] shadow-lg hover:shadow-xl transition-all cursor-pointer select-none active:scale-[0.98];
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2.5 px-6 sm:px-8 py-3.5 sm:py-4 rounded-xl sm:rounded-2xl bg-slate-900 hover:bg-slate-800 text-white font-bold text-xs sm:text-base min-h-[44px] shadow-md hover:shadow-lg transition-all cursor-pointer select-none active:scale-[0.98];
+  }
+
+  .btn-outline {
+    @apply inline-flex items-center justify-center gap-2.5 px-6 sm:px-8 py-3.5 sm:py-4 rounded-xl sm:rounded-2xl bg-transparent border-2 border-blue-600 text-blue-600 hover:bg-blue-600 hover:text-white font-bold text-xs sm:text-base min-h-[44px] transition-all cursor-pointer select-none active:scale-[0.98];
+  }
+
+  .btn-accent {
+    @apply inline-flex items-center justify-center gap-2.5 px-6 sm:px-8 py-3.5 sm:py-4 rounded-xl sm:rounded-2xl bg-red-600 hover:bg-red-700 text-white font-extrabold text-xs sm:text-base min-h-[44px] shadow-lg hover:shadow-xl transition-all cursor-pointer select-none active:scale-[0.98];
+  }
+
+  /* Grid Layout Helpers */
+  .grid-layout-3 {
+    @apply grid sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8;
+  }
+
+  .grid-layout-2 {
+    @apply grid md:grid-cols-2 gap-8 sm:gap-12 items-center;
+  }
+}
+
+/* Custom Hero & Interactive Elements */
+.laser-beam-line {
+  background: linear-gradient(
+    90deg,
+    transparent,
+    #2563eb,
+    #d82027,
+    #2563eb,
+    transparent
+  );
+  background-size: 200% 100%;
+  animation: laserGlow 3s linear infinite;
+}
+
+@keyframes laserGlow {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+.header-transparent {
+  background-color: transparent;
+}
+
+.header-scrolled {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  background-color: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(226, 232, 240, 0.8);
+  box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.08);
+}
+
+.hero-zoom-bg {
+  transform: scale(1);
+  transition: transform 6s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+.swiper-slide-active .hero-zoom-bg {
+  transform: scale(1.08);
+}
+
+.hero-nav-btn {
+  width: 48px;
+  height: 48px;
+  border-radius: 16px;
+  background-color: rgba(15, 23, 42, 0.6);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+  z-index: 30;
+}
+
+.hero-nav-btn:hover {
+  background-color: #2563eb;
+  border-color: #2563eb;
+}
+
+.swiper-pagination-hero {
+  position: absolute;
+  bottom: 24px !important;
+  left: 0;
+  right: 0;
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  z-index: 30;
+}
+
+.swiper-pagination-hero .swiper-pagination-bullet {
+  width: 10px;
+  height: 10px;
+  background: white;
+  opacity: 0.4;
+  transition: all 0.3s ease;
+  margin: 0 !important;
+  border-radius: 9999px;
+}
+
+.swiper-pagination-hero .swiper-pagination-bullet-active {
+  width: 28px;
+  border-radius: 9999px;
+  background: #2563eb;
+  opacity: 1;
+}
+
+/* Trust Cards Ultra-Smooth Interactive Hover System */
+.trust-card {
+  transition:
+    transform 0.4s cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 0.4s cubic-bezier(0.16, 1, 0.3, 1),
+    border-color 0.4s ease;
+}
+
+.trust-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 40px -15px rgba(15, 23, 42, 0.25);
+}
+
+.trust-card .card-img {
+  opacity: 0;
+  transition:
+    opacity 0.5s ease-out,
+    transform 0.7s ease-out;
+}
+
+.trust-card:hover .card-img,
+.trust-card.is-active .card-img {
+  opacity: 1 !important;
+  transform: scale(1.05);
+}
+
+.trust-card .card-gradient {
+  opacity: 0;
+  transition: opacity 0.5s ease-out;
+}
+
+.trust-card:hover .card-gradient,
+.trust-card.is-active .card-gradient {
+  opacity: 0.95 !important;
+}
+
+.trust-card .card-num {
+  transition: color 0.4s ease-out;
+}
+
+.trust-card:hover .card-num,
+.trust-card.is-active .card-num {
+  color: rgba(255, 255, 255, 0.2) !important;
+}
+
+.trust-card .card-title {
+  transition: color 0.4s ease-out;
+}
+
+.trust-card:hover .card-title,
+.trust-card.is-active .card-title {
+  color: #ffffff !important;
+}
+
+.trust-card .card-desc {
+  transition: color 0.4s ease-out;
+}
+
+.trust-card:hover .card-desc,
+.trust-card.is-active .card-desc {
+  color: #cbd5e1 !important;
+}
+
+.trust-card .card-btn {
+  transition: color 0.4s ease-out;
+}
+
+.trust-card:hover .card-btn,
+.trust-card.is-active .card-btn {
+  color: #60a5fa !important;
+}
+
+.trust-card .card-tag-text {
+  transition: color 0.4s ease-out;
+}
+
+.trust-card:hover .card-tag-text,
+.trust-card.is-active .card-tag-text {
+  color: #60a5fa !important;
+}
+
+.trust-card .card-tag-bar {
+  transition: background-color 0.4s ease-out;
+}
+
+.trust-card:hover .card-tag-bar,
+.trust-card.is-active .card-tag-bar {
+  background-color: #3b82f6 !important;
+}
+
+/* Swiper Testimonials Clean Responsive Styles */
+.swiper-testimonials {
+  width: 100%;
+  max-width: 100%;
+}
+
+.swiper-testimonials .swiper-slide {
+  height: auto;
+}
+
+/* Swiper Clients Custom Pagination & Bullet Styling */
+.clients-pagination {
+  position: relative !important;
+  bottom: 0 !important;
+  margin-top: 1.25rem !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 0.5rem !important;
+}
+
+.clients-pagination .swiper-pagination-bullet {
+  width: 8px !important;
+  height: 8px !important;
+  background-color: #cbd5e1 !important;
+  opacity: 1 !important;
+  border-radius: 9999px !important;
+  margin: 0 !important;
+  transition: all 0.35s cubic-bezier(0.4, 0, 0.2, 1) !important;
+  cursor: pointer !important;
+}
+
+.clients-pagination .swiper-pagination-bullet:hover {
+  background-color: #94a3b8 !important;
+}
+
+.clients-pagination .swiper-pagination-bullet-active {
+  width: 28px !important;
+  height: 8px !important;
+  background-color: #2563eb !important;
+  border-radius: 9999px !important;
+}
